@@ -1,6 +1,6 @@
 [project]
 name = "weeds-ml"
 version = "0.1.0"
-description = "Image generation using DCGAN and ACGAN"
+description = "DCGAN and ACGAN for Weed Discrimination Task Training"
 requires-python = ">=3.11"
 dependencies = []
